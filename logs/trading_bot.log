@@ -1,0 +1,12 @@
+2026-03-25 11:39:06 | INFO     | trading_bot.orders   | Order validated and ready to submit.
+2026-03-25 11:39:06 | INFO     | trading_bot.client   | Binance Futures Testnet client initialized successfully.
+2026-03-25 11:39:06 | DEBUG    | trading_bot.client   | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-25 11:39:07 | DEBUG    | trading_bot.client   | Order response: {'orderId': 12988963122, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ865de957a6d82defb23a6f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774418946907}
+2026-03-25 11:39:07 | INFO     | trading_bot.client   | Order placed — orderId=12988963122 status=NEW
+2026-03-25 11:39:07 | INFO     | trading_bot          | Order completed — orderId=12988963122
+2026-03-25 11:40:16 | INFO     | trading_bot.orders   | Order validated and ready to submit.
+2026-03-25 11:40:17 | INFO     | trading_bot.client   | Binance Futures Testnet client initialized successfully.
+2026-03-25 11:40:17 | DEBUG    | trading_bot.client   | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 100000.0, 'timeInForce': 'GTC'}
+2026-03-25 11:40:17 | DEBUG    | trading_bot.client   | Order response: {'orderId': 12988976708, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ37111e3ae604a3529c9902', 'price': '100000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774419017651}
+2026-03-25 11:40:17 | INFO     | trading_bot.client   | Order placed — orderId=12988976708 status=NEW
+2026-03-25 11:40:17 | INFO     | trading_bot          | Order completed — orderId=12988976708
